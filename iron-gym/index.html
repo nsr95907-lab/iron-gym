@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="data:," />
+  <title>IRON GYM — Nasr City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav" id="navbar">
+    <div class="container nav-inner">
+      <a class="logo" href="#home"><span class="mark">IG</span><span>IRON GYM<small>NASR CITY</small></span></a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Why Us</a></li>
+          <li><a href="#trainers">Trainers</a></li>
+          <li><a href="#pricing">Plans</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#bmi">BMI Check</a></li>
+          <li><a href="#join">Join</a></li>
+        </ul>
+      </nav>
+      <a class="nav-cta" href="#join">Join Now</a>
+      <button class="burger" id="burger" aria-label="Open menu"
+        aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <span class="hero-badge">● Open every day, 6 AM – 12 midnight</span>
+      <h1>Build the <em>strongest version</em> of yourself at Iron Gym</h1>
+      <p class="sub">State-of-the-art equipment, certified coaches who follow you step by step, and nutrition plans
+        built on InBody measurements — everything you need to reach your goal, in one place in Nasr City.</p>
+      <div class="hero-btns">
+        <a class="btn btn-primary" href="#join">Join Now</a>
+        <a class="btn btn-ghost" href="#pricing">View Plans</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b><span class="count" data-target="2500">0</span>+</b><span>Active members</span></div>
+        <div class="stat"><b><span class="count" data-target="18">0</span></b><span>Certified coaches</span></div>
+        <div class="stat"><b><span class="count" data-target="12">0</span></b><span>Years of experience</span></div>
+        <div class="stat"><b><span class="count" data-target="40">0</span>+</b><span>Classes per week</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Features ===== -->
+  <section id="features">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">WHY IRON GYM?</span>
+        <h2>Everything you need to really change</h2>
+        <p>Not just equipment — a complete system of training, follow-up and nutrition.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat reveal">
+          <div class="ic"><svg viewBox="0 0 24 24">
+              <path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11" />
+            </svg></div>
+          <h3>Latest Equipment</h3>
+          <p>Imported cardio and strength machines from the newest models, maintained regularly so every machine is
+            ready whenever you train.</p>
+        </div>
+        <div class="feat reveal">
+          <div class="ic"><svg viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5" />
+            </svg></div>
+          <h3>Certified Coaches</h3>
+          <p>18 male and female coaches with international certifications, and a training program written for your goal
+            and level from day one.</p>
+        </div>
+        <div class="feat reveal">
+          <div class="ic"><svg viewBox="0 0 24 24">
+              <path d="M4 19V5M4 19h16M8 15v-3M12 15V8M16 15v-5" />
+            </svg></div>
+          <h3>Tracking &amp; Nutrition</h3>
+          <p>A monthly InBody scan to track muscle and fat percentages, with a nutrition plan adjusted to your results.
+          </p>
+        </div>
+        <div class="feat reveal">
+          <div class="ic"><svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3.5 2" />
+            </svg></div>
+          <h3>Flexible Hours</h3>
+          <p>Open every day from 6 AM to 12 midnight, with dedicated ladies-only hours — train at the time that suits
+            you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Trainers ===== -->
+  <section class="trainers-sec" id="trainers">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">OUR TEAM</span>
+        <h2>Train with the best coaches</h2>
+        <p>Internationally certified coaches with real experience taking champions and beginners alike to their goals.
+        </p>
+      </div>
+      <div class="trainer-grid">
+        <article class="trainer reveal">
+          <img src="images/trainer-1.jpg" alt="Coach Ahmed Samy — bodybuilding coach" loading="lazy">
+          <div class="body">
+            <h3>Coach Ahmed Samy</h3>
+            <div class="role">Bodybuilding &amp; Muscle Building</div>
+            <p>10 years of experience in muscle building and competition prep, having prepared more than 30 athletes for
+              national championships. His programs are built on smart progression and precise nutrition.</p>
+            <div class="tags"><span class="tag">Muscle Building</span><span class="tag">Competition Prep</span><span
+                class="tag">Strength</span></div>
+          </div>
+        </article>
+        <article class="trainer reveal">
+          <img src="images/trainer-2.jpg" alt="Coach Mohamed Ali — fitness and CrossFit coach" loading="lazy">
+          <div class="body">
+            <h3>Coach Mohamed Ali</h3>
+            <div class="role">Fitness &amp; CrossFit</div>
+            <p>Specialist in functional fitness and weight loss, known for high-energy classes. He has helped more than
+              500 members lose weight and keep the results.</p>
+            <div class="tags"><span class="tag">CrossFit</span><span class="tag">Weight Loss</span><span
+                class="tag">Functional Fitness</span></div>
+          </div>
+        </article>
+        <article class="trainer reveal">
+          <img src="images/coach-salma.png" alt="Coach Salma — yoga and cardio coach" loading="lazy">
+          <div class="body">
+            <h3>Coach Salma</h3>
+            <div class="role">Yoga &amp; Cardio</div>
+            <p>Internationally certified yoga instructor specializing in cardio and flexibility classes. Her sessions
+              suit all levels and help you improve your fitness and reduce stress at the same time.</p>
+            <div class="tags"><span class="tag">Yoga</span><span class="tag">Cardio</span><span
+                class="tag">Flexibility</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Pricing ===== -->
+  <section id="pricing">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">PLANS</span>
+        <h2>Choose the plan that fits you</h2>
+        <p>No hidden commitments — and save 33% with an annual membership.</p>
+      </div>
+      <div class="toggle-wrap reveal">
+        <div class="bill-toggle" role="group" aria-label="Billing period">
+          <button type="button" class="bill-btn active" id="billMonthly">Monthly</button>
+          <button type="button" class="bill-btn" id="billAnnual">Annual <span class="save">Save 33%</span></button>
+        </div>
+      </div>
+      <div class="price-grid">
+        <div class="plan reveal">
+          <h3>Basic</h3>
+          <div class="price"><b class="price-val" data-monthly="600" data-annual="4800">600</b> <span>EGP</span></div>
+          <div class="per price-per">per month</div>
+          <ul>
+            <li>Full-day access to the equipment floor</li>
+            <li>2 group classes per week</li>
+            <li>Personal locker and showers</li>
+            <li>InBody scan on joining</li>
+            <li class="off">Personal training program</li>
+            <li class="off">Nutrition plan &amp; monthly follow-up</li>
+          </ul>
+          <button class="btn btn-outline plan-btn" data-plan="Basic">Join Basic</button>
+        </div>
+        <div class="plan featured reveal">
+          <span class="badge">Most Popular</span>
+          <h3>Pro</h3>
+          <div class="price"><b class="price-val" data-monthly="900" data-annual="7200">900</b> <span>EGP</span></div>
+          <div class="per price-per">per month</div>
+          <ul>
+            <li>Everything in the Basic plan</li>
+            <li>Unlimited group classes</li>
+            <li>Personal training program</li>
+            <li>Monthly InBody scan</li>
+            <li>Basic nutrition plan</li>
+            <li class="off">Private training sessions</li>
+          </ul>
+          <button class="btn btn-primary plan-btn" data-plan="Pro">Join Pro</button>
+        </div>
+        <div class="plan reveal">
+          <h3>Elite</h3>
+          <div class="price"><b class="price-val" data-monthly="1200" data-annual="9600">1200</b> <span>EGP</span></div>
+          <div class="per price-per">per month</div>
+          <ul>
+            <li>Everything in the Pro plan</li>
+            <li>4 private training sessions per month</li>
+            <li>Full nutrition plan &amp; weekly follow-up</li>
+            <li>Bring a friend every month</li>
+            <li>Sauna &amp; muscle recovery</li>
+          </ul>
+          <button class="btn btn-outline plan-btn" data-plan="Elite">Join Elite</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Schedule ===== -->
+  <section class="schedule-sec" id="schedule">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">CLASS SCHEDULE</span>
+        <h2>Classes every day, all week long</h2>
+        <p>Pick a day to see the available classes, their times and the coach in charge.</p>
+      </div>
+      <div class="day-tabs reveal" id="dayTabs" role="tablist"></div>
+      <div class="class-list reveal" id="classList"></div>
+    </div>
+  </section>
+
+  <!-- ===== BMI ===== -->
+  <section id="bmi">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">YOUR HEALTH IN NUMBERS</span>
+        <h2>Calculate your Body Mass Index (BMI)</h2>
+        <p>A quick starting point to know where you stand — your first InBody scan with us will be more accurate and
+          complete.</p>
+      </div>
+      <div class="bmi-wrap reveal">
+        <div>
+          <h3>Enter your details</h3>
+          <p class="hint">BMI = weight (kg) ÷ height² (in meters).</p>
+          <div class="field"><label for="bmiWeight">Weight (kg)</label><input type="number" id="bmiWeight" min="25"
+              max="300" placeholder="e.g. 80" inputmode="decimal"></div>
+          <div class="field"><label for="bmiHeight">Height (cm)</label><input type="number" id="bmiHeight" min="100"
+              max="250" placeholder="e.g. 175" inputmode="decimal"></div>
+          <button class="btn btn-primary" id="bmiBtn" style="width:100%">Calculate</button>
+        </div>
+        <div class="bmi-result" id="bmiResult">
+          <div class="num" id="bmiNum" style="color:var(--muted2)">—</div>
+          <div class="cat" id="bmiCat">Your result will appear here</div>
+          <p class="tip" id="bmiTip">Enter your weight and height, then press "Calculate".</p>
+          <div class="bmi-bar"><span class="marker" id="bmiMarker"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Testimonials ===== -->
+  <section class="testi-sec">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">MEMBER STORIES</span>
+        <h2>Real people, real results</h2>
+      </div>
+      <div class="testi-grid">
+        <div class="testi reveal">
+          <div class="stars">★★★★★</div>
+          <p>"I lost 14 kilos in 4 months with Coach Mohamed Ali. The monthly InBody follow-up let me see my progress in
+            numbers, and that's what kept me going."</p>
+          <div class="who"><span class="ava">K</span>
+            <div><b>Karim Hassan</b><span>Member for 1.5 years — weight loss</span></div>
+          </div>
+        </div>
+        <div class="testi reveal">
+          <div class="stars">★★★★★</div>
+          <p>"The best gym I've tried in Nasr City. The equipment is new, the place is always clean, and Coach Salma's
+            yoga classes have become an essential part of my week."</p>
+          <div class="who"><span class="ava">N</span>
+            <div><b>Nourhan Adel</b><span>Member for 2 years — yoga &amp; cardio</span></div>
+          </div>
+        </div>
+        <div class="testi reveal">
+          <div class="stars">★★★★★</div>
+          <p>"I was a complete beginner and afraid to start. Coach Ahmed built me a program from zero, and now, 8 months
+            later, I've gained 6 kilos of muscle and my shape has completely changed."</p>
+          <div class="who"><span class="ava">Y</span>
+            <div><b>Youssef Tarek</b><span>Member for 8 months — muscle building</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Join ===== -->
+  <section id="join">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="kicker">START TODAY</span>
+        <h2>Leave your details and we'll reach you on WhatsApp</h2>
+        <p>Fill in the form and you'll be redirected to WhatsApp to confirm your membership in one minute.</p>
+      </div>
+      <div class="join-grid">
+        <form class="join-form reveal" id="joinForm">
+          <h3>Membership Form</h3>
+          <div class="form-row">
+            <div class="field"><label for="fName">Full name</label><input type="text" id="fName" required
+                placeholder="Your name" autocomplete="name"></div>
+            <div class="field"><label for="fPhone">Mobile number</label><input type="tel" id="fPhone" required
+                placeholder="01xxxxxxxxx" pattern="[0-9+ ]{10,15}" autocomplete="tel"></div>
+          </div>
+          <div class="form-row">
+            <div class="field"><label for="fPlan">Plan</label>
+              <select id="fPlan">
+                <option value="Basic">Basic — 600 EGP / month</option>
+                <option value="Pro" selected>Pro — 900 EGP / month</option>
+                <option value="Elite">Elite — 1200 EGP / month</option>
+              </select>
+            </div>
+            <div class="field"><label for="fGoal">Your training goal</label>
+              <select id="fGoal">
+                <option>Build muscle</option>
+                <option>Lose weight</option>
+                <option>General fitness</option>
+                <option>Competition prep</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Confirm on WhatsApp</button>
+          <p class="form-note">Pressing the button opens WhatsApp with a ready message containing your details — review
+            it and hit send.</p>
+        </form>
+        <aside class="info-card reveal">
+          <h3>Visit or contact us</h3>
+          <div class="info-item">
+            <span class="ic"><svg viewBox="0 0 24 24">
+                <path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z" />
+                <circle cx="12" cy="10" r="2.6" />
+              </svg></span>
+            <div><b>Address</b><span>15 Mostafa El-Nahas St., Nasr City, Cairo</span></div>
+          </div>
+          <div class="info-item">
+            <span class="ic"><svg viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3.5 2" />
+              </svg></span>
+            <div><b>Opening hours</b><span>Every day, 6 AM – 12 midnight</span></div>
+          </div>
+          <div class="info-item">
+            <span class="ic"><svg viewBox="0 0 24 24">
+                <path
+                  d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.25a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z" />
+              </svg></span>
+            <div><b>WhatsApp / Phone</b><span>0114 922 2353</span></div>
+          </div>
+          <div class="info-item">
+            <span class="ic"><svg viewBox="0 0 24 24">
+                <path d="M4 6h16v12H4z" />
+                <path d="m4 7 8 6 8-6" />
+              </svg></span>
+            <div><b>First visit</b><span>Your first trial class is free — come and try before you join</span></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <a class="logo" href="#home" style="margin-bottom:12px"><span class="mark">IG</span><span>IRON GYM<small>NASR
+                CITY</small></span></a>
+          <p>A complete gym in the heart of Nasr City: modern equipment, certified coaches, and real follow-up in
+            numbers — from your first day until you reach your goal.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#features">Why Iron Gym?</a></li>
+            <li><a href="#trainers">Trainers</a></li>
+            <li><a href="#pricing">Plans &amp; Prices</a></li>
+            <li><a href="#schedule">Class Schedule</a></li>
+            <li><a href="#join">Join Now</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul>
+            <li>15 Mostafa El-Nahas St., Nasr City, Cairo</li>
+            <li>WhatsApp: 0114 922 2353</li>
+            <li>Every day: 6 AM – 12 midnight</li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bottom">© 2026 IRON GYM. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
